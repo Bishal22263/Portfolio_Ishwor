@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ishwor Dhital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="https://www.pexels.com/download/video/3130284/" type="video/mp4" />
+    </video>
+    <div class="video-overlay"></div>
+
+    <!--navigation  -->
+    <nav class="top-nav">
+      <!-- Mobile Menu Button -->
+      <div class="mobile-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Menu Links -->
+      <div class="nav-links" id="navLinks">
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#skills" onclick="closeMenu()">Skills</a>
+        <a href="#projects" onclick="closeMenu()">Projects</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="left-side">
+        <h1 class="big-name">ISHWOR<br>DHITAL</h1>
+        <p class="subtitle">Front-End Developer</p>
+      </div>
+
+      <div class="right-side">
+        <img src="images/ishwor.jpg" alt="Ishwor Dhital" class="circle-photo" />
+
+        <div class="services">
+          <ul>
+            <li>Full-Stack Web Development</li>
+            <li>UI / UX Design (Figma)</li>
+            <li>Artificial Intelligence</li>
+          </ul>
+
+          <div class="social-buttons">
+            <a href="#contact" class="work-btn">Work with Me</a>
+
+            <div class="social-icons">
+              <a href="https://www.facebook.com/bishal.dhital.619639" target="_blank">
+                <img src="https://img.icons8.com/fluency/48/facebook-new.png" alt="Facebook" />
+              </a>
+              <a href="https://www.instagram.com/_bishaldhital92/" target="_blank">
+                <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hi! I'm Ishwor Dhital, a Herald College student from Rukum West, where I
+        grew up seeing every hill ridge as a bookmark for stories yet to be
+        written. Travel became my quiet addiction—I scroll bus timetables at
+        midnight, chasing that moment when a new city wraps around me like an
+        unfamiliar song. My backpack is never fully unpacked, always ready with
+        a spare charger, faded football jersey, and dog-eared novel for the next
+        spontaneous journey.Window seats feel sacred to me; roadside neon and
+        mountain silences tell better stories than any playlist.</p>
+    </section><br>
+
+    <section id="skills">
+      <h2> Skills</h2>
+      <div class="skill-list">
+        <div class="skill-item">Javascript</div>
+        <div class="skill-item">C#</div>
+        <div class="skill-item">Python</div>
+        <div class="skill-item">Java</div>
+        <div class="skill-item">SQL</div>
+        <div class="skill-item">Git & GitHub</div>
+        <div class="skill-item">Figma</div>
+        <div class="skill-item">Html</div>
+        <div class="skill-item">Css</div>
+        <div class="skill-item">Gaming</div>
+      </div>
+    </section><br>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div id="projectList">
+        <div class="project"><img src="https://play-lh.googleusercontent.com/RkimxJsKgokUKkovygLAoLiBYtjW-CTc6Qea80jfgViEwcEn_oZ-Hcr_tFjF-TVtXFY=w526-h296-rw" /><p>LiveWeather App</p></div>
+        <div class="project"><img src="images/BankingSystem.png" /><p>banking system</p></div>
+        <div class="project"><img src="images/portfolio.png" /><p>This Portfolio</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit" class="submitButton">Send Message</button>
+      </form>
+    </section>
+
+    <footer><p>© 2025 Ishwor Dhital</p></footer>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
